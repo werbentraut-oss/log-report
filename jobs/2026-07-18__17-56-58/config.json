@@ -1,0 +1,14 @@
+{
+    "job_name": "2026-07-18__17-56-58",
+    "debug": true,
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "C:\\Users\\werbe\\log-report"
+        }
+    ]
+}

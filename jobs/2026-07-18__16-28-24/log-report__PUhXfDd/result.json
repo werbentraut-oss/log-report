@@ -1,0 +1,111 @@
+{
+    "id": "8c606348-1e2c-4a38-97d8-bd8b0149c936",
+    "task_name": "dynamo/log-report",
+    "trial_name": "log-report__PUhXfDd",
+    "trial_uri": "file:///C:/Users/werbe/log-report/jobs/2026-07-18__16-28-24/log-report__PUhXfDd",
+    "task_id": {
+        "path": "C:\\Users\\werbe\\log-report"
+    },
+    "source": null,
+    "task_checksum": "cf432b891b3de0543117d08b9e77a855ed2d671692d2356ab9b05716d407a256",
+    "config": {
+        "task": {
+            "path": "C:\\Users\\werbe\\log-report",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "log-report__PUhXfDd",
+        "trials_dir": "jobs\\2026-07-18__16-28-24",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "oracle",
+            "import_path": null,
+            "model_name": null,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "89091911-0710-4c29-8d5c-cf9fe8889d3c"
+    },
+    "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": null,
+    "exception_info": {
+        "exception_type": "RewardFileNotFoundError",
+        "exception_message": "No reward file found at jobs\\2026-07-18__16-28-24\\log-report__PUhXfDd\\verifier\\reward.txt or jobs\\2026-07-18__16-28-24\\log-report__PUhXfDd\\verifier\\reward.json",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\werbe\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\trial\\trial.py\", line 353, in run\n    await self._run()\n  File \"C:\\Users\\werbe\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\trial\\single_step.py\", line 52, in _run\n    await self._run_verifier()\n  File \"C:\\Users\\werbe\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\trial\\single_step.py\", line 105, in _run_verifier\n    self.result.verifier_result = await self._run_shared_verifier(\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\werbe\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\trial\\trial.py\", line 529, in _run_shared_verifier\n    return await asyncio.wait_for(\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\werbe\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\Lib\\asyncio\\tasks.py\", line 520, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"C:\\Users\\werbe\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\verifier\\verifier.py\", line 232, in verify\n    raise RewardFileNotFoundError(\nharbor.verifier.verifier.RewardFileNotFoundError: No reward file found at jobs\\2026-07-18__16-28-24\\log-report__PUhXfDd\\verifier\\reward.txt or jobs\\2026-07-18__16-28-24\\log-report__PUhXfDd\\verifier\\reward.json\n",
+        "occurred_at": "2026-07-18T16:29:23.401122"
+    },
+    "started_at": "2026-07-18T20:28:25.722000Z",
+    "finished_at": "2026-07-18T20:29:34.250058Z",
+    "environment_setup": {
+        "started_at": "2026-07-18T20:28:26.151059Z",
+        "finished_at": "2026-07-18T20:29:20.064215Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-07-18T20:29:20.064215Z",
+        "finished_at": "2026-07-18T20:29:20.064727Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-07-18T20:29:20.064727Z",
+        "finished_at": "2026-07-18T20:29:21.351493Z"
+    },
+    "verifier": {
+        "started_at": "2026-07-18T20:29:21.827754Z",
+        "finished_at": "2026-07-18T20:29:23.388700Z"
+    },
+    "step_results": null
+}
